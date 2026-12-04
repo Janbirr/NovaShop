@@ -1,12 +1,12 @@
 
 var games = [
-  { id: "mlbb", name: "Mobile Legends: Bang Bang", currency: "Diamonds", icon: "mlbb.jpg",
+  { id: "mlbb", name: "Mobile Legends: Bang Bang", currency: "Diamonds", icon: "https://raw.githubusercontent.com/Janbirr/finalproj/main/mlbb.jpg",
     packages: [{ amount: 50, price: 56 }, { amount: 100, price: 112 }, { amount: 250, price: 280 }, { amount: 500, price: 560 }, { amount: 1000, price: 1120 }] },
-  { id: "codm", name: "Call of Duty Mobile", currency: "CP", icon: "codm.jpg",
+  { id: "codm", name: "Call of Duty Mobile", currency: "CP", icon: "https://raw.githubusercontent.com/Janbirr/finalproj/main/codm.jpg",
     packages: [{ amount: 50, price: 56 }, { amount: 100, price: 112 }, { amount: 250, price: 280 }, { amount: 500, price: 560 }, { amount: 1000, price: 1120 }] },
-  { id: "hok", name: "Honor of Kings", currency: "Tokens", icon: "hok.jpg",
+  { id: "hok", name: "Honor of Kings", currency: "Tokens", icon: "https://raw.githubusercontent.com/Janbirr/finalproj/main/hok.jpg",
     packages: [{ amount: 50, price: 56 }, { amount: 100, price: 112 }, { amount: 250, price: 280 }, { amount: 500, price: 560 }, { amount: 1000, price: 1120 }] },
-  { id: "pubgm", name: "PUBG Mobile", currency: "UC", icon: "pubgm.webp",
+  { id: "pubgm", name: "PUBG Mobile", currency: "UC", icon: "https://raw.githubusercontent.com/Janbirr/finalproj/main/pubgm.webp",
     packages: [{ amount: 50, price: 56 }, { amount: 100, price: 112 }, { amount: 250, price: 280 }, { amount: 500, price: 560 }, { amount: 1000, price: 1120 }] }
 ];
 
